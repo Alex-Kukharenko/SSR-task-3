@@ -1,133 +1,14 @@
-.page {
-  min-height: 100vh;
-  background: #0d0d0f;
-  color: #e8e8ec;
-  font-family: Georgia, serif;
-  padding: 3rem 1.5rem;
+.container {
+  max-width: 600px;
+  margin-inline: auto;
 }
 
-/* ── Header ── */
-.header {
-  text-align: center;
-  margin-bottom: 3rem;
+.userItem {
+  font-size: 20px;
+  padding: 10px 15px;
+  border: 1px solid #000;
+  border-radius: 5px;
+  background-color: #999;
+  margin-bottom: 5px;
 }
 
-.title {
-  font-size: clamp(2.5rem, 6vw, 4.5rem);
-  font-weight: 700;
-  letter-spacing: -0.03em;
-  background: linear-gradient(135deg, #c8b4f8 0%, #84d0ff 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
-  line-height: 1.1;
-}
-
-.subtitle {
-  margin-top: 0.75rem;
-  color: #6b6b7a;
-  font-size: 0.95rem;
-  font-family: 'Courier New', monospace;
-  letter-spacing: 0.08em;
-}
-
-/* ── List ── */
-.list {
-  list-style: none;
-  padding: 0;
-  margin: 0 auto;
-  max-width: 780px;
-  display: flex;
-  flex-direction: column;
-  gap: 1rem;
-}
-
-/* ── Card ── */
-.card {
-  display: grid;
-  grid-template-columns: 3rem 1fr auto;
-  align-items: center;
-  gap: 1.25rem;
-  padding: 1.25rem 1.5rem;
-  background: #16161a;
-  border: 1px solid #2a2a32;
-  border-radius: 12px;
-  transition: border-color 0.2s, transform 0.2s;
-}
-
-.card:hover {
-  border-color: #c8b4f8;
-  transform: translateX(4px);
-}
-
-/* ── Avatar ── */
-.avatar {
-  width: 3rem;
-  height: 3rem;
-  border-radius: 50%;
-  background: linear-gradient(135deg, #c8b4f8, #84d0ff);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 1.2rem;
-  font-weight: 700;
-  color: #0d0d0f;
-  flex-shrink: 0;
-}
-
-/* ── Info ── */
-.info {
-  display: flex;
-  flex-direction: column;
-  gap: 0.2rem;
-  min-width: 0;
-}
-
-.name {
-  font-size: 1.05rem;
-  font-weight: 600;
-  color: #e8e8ec;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-}
-
-.meta {
-  font-size: 0.8rem;
-  color: #6b6b7a;
-  font-family: 'Courier New', monospace;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-}
-
-/* ── Tags ── */
-.tags {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-end;
-  gap: 0.35rem;
-  flex-shrink: 0;
-}
-
-.tag {
-  font-size: 0.72rem;
-  font-family: 'Courier New', monospace;
-  padding: 0.2rem 0.6rem;
-  border-radius: 999px;
-  background: #1f1f28;
-  border: 1px solid #2a2a32;
-  color: #9d9db0;
-  white-space: nowrap;
-}
-
-/* ── Responsive ── */
-@media (max-width: 540px) {
-  .card {
-    grid-template-columns: 2.5rem 1fr;
-  }
-
-  .tags {
-    display: none;
-  }
-}

@@ -1,19 +1,20 @@
-import type { Metadata } from "next";
-import "./globals.css";
+import type { Metadata } from 'next'
+import './globals.css'
 
 export const metadata: Metadata = {
-  title: "Next Users App",
-  description: "Server Component demo with CSS Modules",
-};
+  title: 'SSR task 3',
+  description: 'Server Component',
+}
 
 export default function RootLayout({
   children,
 }: Readonly<{
-  children: React.ReactNode;
+  children: React.ReactNode
 }>) {
   return (
     <html lang="ru">
       <body>{children}</body>
     </html>
-  );
+  )
 }
+
